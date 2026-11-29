@@ -21,7 +21,7 @@ export default function Hero() {
             style={{ color: "var(--text)" }}
             className="text-4xl sm:text-5xl md:text-7xl font-bold leading-tight mb-4"
           >
-            Game
+            Game & Product
             <br />
             <span style={{ color: "var(--accent)" }}>Designer.</span>
           </h1>
@@ -30,11 +30,11 @@ export default function Hero() {
             style={{ color: "var(--text-muted)" }}
             className="text-lg md:text-xl leading-relaxed mb-12"
           >
-            Game designer with a strong foundation in QA, bringing a
-            detail-oriented approach to crafting engaging and polished player
-            experiences. Skilled in level design, gameplay systems, and
-            documentation, with a focus on blending creativity with practical
-            execution.
+            Designer focused on creating engaging, intuitive, and user-centered
+            experiences across games and digital products. Skilled in gameplay
+            systems, level design, UI/UX, user flows, and design documentation,
+            with a detail-oriented approach to blending creativity, usability,
+            and practical execution.
           </p>
 
           <div className="flex flex-wrap gap-4 mb-16">
@@ -104,7 +104,6 @@ export default function Hero() {
           }}
         />
       </div>
-
     </section>
   );
 }

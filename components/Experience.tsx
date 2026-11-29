@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 
 const EXPERIENCES = [
   {
-    role: "Game Designer 2",
+    role: "Game/Product Designer 2",
     company: "Capsitech",
     type: "Full-time",
     period: "AUG 2026 – PRESENT",
